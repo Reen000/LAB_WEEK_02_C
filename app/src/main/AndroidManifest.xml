@@ -11,6 +11,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.LAB_WEEK_02_C">
+
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -19,14 +20,15 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
         <activity
             android:name=".StandardActivity"
-            android:launchMode="standard">
-        </activity>
+            android:launchMode="standard" />
+
         <activity
             android:name=".SingleTopActivity"
-            android:launchMode="singleTop">
-        </activity>
+            android:launchMode="singleTop" />
+
     </application>
 
 </manifest>
